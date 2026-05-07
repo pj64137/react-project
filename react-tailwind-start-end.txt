@@ -1,0 +1,33 @@
+npm create vite@latest .
+react select
+javascript select
+yes entert
+
+tailwind install
+npm install -D tailwindcss@3 postcss autoprefixer
+
+npx tailwindcss init -p
+
+tailwind.config.js replace this text
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,jsx}"
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+
+
+npm run dev
+
+
+download for menu link ke liye ye download karna hoga
+npm install react-router-dom
+
+
+npm install swiper
+
+npm run dev
